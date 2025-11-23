@@ -7,11 +7,10 @@
 This contains everything you need to run your app locally.
 
 View your app in AI Studio: https://ai.studio/apps/drive/13adoGRNGYdqJNSm-4VYGJJd2zL4GVFMY
-
+<img width="1364" height="740" alt="image" src="https://github.com/user-attachments/assets/508af574-4224-4a25-9561-6dcf22637b96" />
 ## Run Locally
 
 **Prerequisites:**  Node.js
-
 
 1. Install dependencies:
    `npm install`

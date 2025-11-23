@@ -1,0 +1,5 @@
+{
+  "name": "Copy of 双折射交互演示 (Birefringence Viz)",
+  "description": "Interactive visualization of birefringence in uniaxial crystals using the Huygens principle. Features adjustable light source, optic axis, and refractive indices.",
+  "requestFramePermissions": []
+}
